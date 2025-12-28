@@ -1,0 +1,8 @@
+require_relative "config/application"
+
+# Add your own tasks in files placed in lib/tasks ending in .rake,
+# for example lib/tasks/switch.rake
+#
+# for example lib/tasks/switch.rake
+#
+Rails.application.load_tasks

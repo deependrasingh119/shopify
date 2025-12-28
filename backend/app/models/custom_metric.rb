@@ -1,0 +1,2 @@
+class CustomMetric < ApplicationRecord
+end

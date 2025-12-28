@@ -1,0 +1,7 @@
+#!/usr/bin/env ruby
+APP_PATH = File.expand_path("../config/application.rb", __dir__)
+require_relative "../config/boot"
+require "rake"
+Rake::Task.send :prepend, Rails::API::Task
+Rake::Task.send :include, Rake::DSL
+load Rails.root.join("Rakefile")
