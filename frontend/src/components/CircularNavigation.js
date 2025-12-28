@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'; // Import Link
 
 function CircularNavigation() {
   const navItems = [
-    { name: 'Profile', icon: '👤', path: '/profile' }, // Added path
+    { name: 'Profile', icon: '👤', path: '/profile-dashboard' }, // Changed path
     { name: 'Sales', icon: '📈', path: '/sales' },     // Added path
     { name: 'Product', icon: '📦', path: '/product' }, // Added path
     { name: 'AI', icon: '🤖', path: '/ai' },          // Added path

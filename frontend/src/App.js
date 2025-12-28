@@ -3,10 +3,14 @@ import { Routes, Route, useNavigate } from 'react-router-dom';
 import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
 import BetterReportsDashboardPage from './pages/BetterReports/DashboardPage';
-import ProfilePage from './pages/ProfilePage'; // Import ProfilePage
-import SalesPage from './pages/SalesPage';     // Import SalesPage
-import ProductPage from './pages/ProductPage'; // Import ProductPage
-import AIPage from './pages/AIPage';           // Import AIPage
+import ProfileDashboardPage from './pages/ProfileDashboardPage';
+import SalesPage from './pages/SalesPage';
+import ProductPage from './pages/ProductPage';
+import AIPage from './pages/AIPage';
+import AddEditProfilePage from './pages/AddEditProfilePage';   // Import AddEditProfilePage
+import AccountSettingPage from './pages/AccountSettingPage'; // Import AccountSettingPage
+import PrivacyPage from './pages/PrivacyPage';         // Import PrivacyPage
+import LogoutPage from './pages/LogoutPage';             // Import LogoutPage
 
 // ProtectedRoute component to guard routes
 const ProtectedRoute = ({ children }) => {
@@ -43,10 +47,10 @@ function App() {
         }
       />
       <Route
-        path="/profile"
+        path="/profile-dashboard"
         element={
           <ProtectedRoute>
-            <ProfilePage />
+            <ProfileDashboardPage />
           </ProtectedRoute>
         }
       />
@@ -73,6 +77,34 @@ function App() {
             <AIPage />
           </ProtectedRoute>
         }
+      />
+      <Route
+        path="/profile/edit"
+        element={
+          <ProtectedRoute>
+            <AddEditProfilePage />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/profile/settings"
+        element={
+          <ProtectedRoute>
+            <AccountSettingPage />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/profile/privacy"
+        element={
+          <ProtectedRoute>
+            <PrivacyPage />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/logout"
+        element={<LogoutPage />} // Logout page does not need to be protected
       />
       {/* Add other protected routes here if any */}
     </Routes>
