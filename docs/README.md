@@ -278,38 +278,5 @@ See [Deployment Guide](docs/DEPLOYMENT_GUIDE.md) for platform-specific instructi
 **Completion:** 1/23 tasks (4%)  
 **Development Time:** ~22 days
 
-See [Project Summary](docs/PROJECT_SUMMARY.md) and [Changelog](docs/CHANGELOG.md) for details.
-
----
-
-## 🤝 Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see [LICENSE](LICENSE) file for details.
-
----
-
-## 💬 Support
-
-- **Email:** 
-- **Documentation:** [docs/](docs/)
-- **Issues:** [GitHub Issues](https://github.com/yourusername/report-flow/issues)
-
----
-
-## 🙏 Acknowledgments
-
-Built with:
-- [Shopify App Template](https://github.com/Shopify/shopify-app-template-react-router)
-- [Shopify Polaris](https://polaris.shopify.com)
-- [React Router](https://reactrouter.com/)
-- [Prisma ORM](https://www.prisma.io/)
-
----
 
 **Made with ❤️ for Shopify Merchants**

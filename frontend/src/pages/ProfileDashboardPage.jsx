@@ -1,27 +1,62 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React from "react";
+import { Link } from "react-router-dom";
+import "../styles/ProfilePage.css";
+
+// A new component to remove link styling
+const StyledLink = ({ to, children }) => (
+  <Link to={to} style={{ textDecoration: 'none', color: 'inherit' }}>
+    {children}
+  </Link>
+);
 
 function ProfileDashboardPage() {
   return (
-    <div style={{ padding: '2rem', textAlign: 'center' }}>
-      <h1>Profile Dashboard</h1>
-      <p>Welcome to your profile management area. Select an option below:</p>
-      <nav style={{ marginTop: '2rem' }}>
-        <ul style={{ listStyle: 'none', padding: 0 }}>
-          <li style={{ margin: '1rem 0' }}>
-            <Link to="/profile/edit" style={{ textDecoration: 'none', color: '#007bff', fontSize: '1.2rem' }}>Add/Edit Profile</Link>
-          </li>
-          <li style={{ margin: '1rem 0' }}>
-            <Link to="/profile/settings" style={{ textDecoration: 'none', color: '#007bff', fontSize: '1.2rem' }}>Account Settings</Link>
-          </li>
-          <li style={{ margin: '1rem 0' }}>
-            <Link to="/profile/privacy" style={{ textDecoration: 'none', color: '#007bff', fontSize: '1.2rem' }}>Privacy Settings</Link>
-          </li>
-          <li style={{ margin: '1rem 0' }}>
-            <Link to="/logout" style={{ textDecoration: 'none', color: '#dc3545', fontSize: '1.2rem' }}>Logout</Link>
-          </li>
-        </ul>
-      </nav>
+    <div className="container">
+      <h1 className="title">Profile Page</h1>
+
+      <div className="profile-card">
+        <div className="avatar">
+          <div className="avatar-inner"></div>
+        </div>
+
+        <div className="profile-details">
+          <h2>John Doe</h2>
+          <p className="email">johndoe@email.com</p>
+          <p className="position">Position: Manager</p>
+        </div>
+      </div>
+
+      <h2 className="section-title">Profile Options</h2>
+
+      <div className="options">
+        <StyledLink to="/profile/edit">
+          <div className="option">
+            <span className="icon">✏️</span>
+            <p>Edit Profile</p>
+          </div>
+        </StyledLink>
+
+        <StyledLink to="/profile/settings">
+          <div className="option">
+            <span className="icon">⚙️</span>
+            <p>Account Settings</p>
+          </div>
+        </StyledLink>
+
+        <StyledLink to="/profile/privacy">
+          <div className="option">
+            <span className="icon">🛡️</span>
+            <p>Privacy Settings</p>
+          </div>
+        </StyledLink>
+
+        <StyledLink to="/logout">
+          <div className="option">
+            <span className="icon">⏻</span>
+            <p>Logout</p>
+          </div>
+        </StyledLink>
+      </div>
     </div>
   );
 }
